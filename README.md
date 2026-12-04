@@ -17,4 +17,4 @@ https://mynex.runasp.net
 
 Use dedicated demo accounts and non-sensitive test data. Never use real banking credentials or funds.
 
--[HomePage Test Cases]()
+-[HomePage Test Cases](https://github.com/CodeSuit/NexBank-TestDocumentation/blob/f9155d3bf12b46ff2a2ff53dd7a2a7ac9f436c78/29-Homepage-Test-Cases.md)
